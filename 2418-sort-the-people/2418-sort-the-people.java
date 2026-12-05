@@ -9,8 +9,8 @@ class Solution {
         String[] ans = new String[n];
         int idx = 0;
 
-        for(String name : map.values())
-            ans[idx++] = name;
+        for(String s : map.values())
+            ans[idx++] = s;
         
         return ans;
     }
