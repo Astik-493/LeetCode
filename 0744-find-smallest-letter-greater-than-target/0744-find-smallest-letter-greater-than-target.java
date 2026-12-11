@@ -1,13 +1,9 @@
 class Solution {
     public char nextGreatestLetter(char[] letters, char target) {
-         TreeSet<Character> set = new TreeSet<>();
-        for(char ch: letters)
-            set.add(ch);
-        
-        Character ans = set.higher(target);
-        if(ans == null)
-            return set.first();
-        
-        return ans;
+        for(int i=0;i<letters.length;i++){
+            if(letters[i]-target > 0)
+                return letters[i];
+        }
+            return letters[0];
     }
 }
