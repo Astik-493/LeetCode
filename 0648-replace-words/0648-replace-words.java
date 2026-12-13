@@ -24,9 +24,7 @@ class Solution {
 
             if(curr.children[idx]==null)
                 return "";
-
             curr = curr.children[idx];
-
             sb.append(s.charAt(i));
 
             if (curr.eow)
