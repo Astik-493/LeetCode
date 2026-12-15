@@ -12,9 +12,6 @@ class Solution {
             if(x1!=x2)
                 pq.add(x1-x2);
         }
-        if(pq.size()==1)
-            return pq.peek();
-
-        return 0;
+        return pq.isEmpty()?0:pq.poll();
     }
 }
