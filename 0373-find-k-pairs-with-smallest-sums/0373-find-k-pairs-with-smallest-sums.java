@@ -1,7 +1,7 @@
 class Solution {
     public List<List<Integer>> kSmallestPairs(int[] nums1, int[] nums2, int k) {
         PriorityQueue<int []> pq = new PriorityQueue<>((a,b)-> a[0] - b[0]);
-        pq.add(new int []{nums1[0]+nums2[1],0,0});
+        pq.add(new int []{nums1[0]+nums2[0],0,0});
 
         HashSet<String>visited = new HashSet<>();
         visited.add("0,0");
