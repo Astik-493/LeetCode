@@ -4,14 +4,10 @@ class Solution {
 
         for(int i =0;i<n;i++){
             int rem = n-i-1;
+           int val = Math.max(1,k-26*rem);
 
-            for(int j =1;j<=26;j++){
-                if(k-j>=rem && k-j<=rem*26){
-                    k-=j;
-                    ans.append((char)('a'+j-1));
-                    break;
-                }
-            } 
+           ans.append((char)('a'+ val - 1));
+           k-=val;
         }
         return ans.toString();
     }
